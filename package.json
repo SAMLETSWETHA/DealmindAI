@@ -1,0 +1,22 @@
+{
+  "name": "dealmind",
+  "version": "1.0.0",
+  "description": "DealMind: a Deal Intelligence Agent that remembers every sales call using Hindsight memory",
+  "scripts": {
+    "seed": "tsx src/seed.ts",
+    "cli": "tsx src/cli.ts",
+    "compare": "tsx src/compare.ts",
+    "learn": "tsx src/learn.ts",
+    "check": "tsc --noEmit",
+    "web": "tsx src/server.ts"
+  },
+  "dependencies": {
+    "@vectorize-io/hindsight-client": "^1.3.3",
+    "dotenv": "^16.4.5"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.5.0"
+  }
+}
